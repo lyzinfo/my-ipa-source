@@ -129,6 +129,14 @@ APPS = [
         "includePrereleases": False,
         "tintColor": "FF9500",
     },
+    {
+        "repo": "CyrilPeng/Venera-Next",
+        "name": "VeneraNext",
+        "bundleIdentifier": "com.github.cyrilpeng.veneranext",
+        "assetRegex": r"^VeneraNext-ios-.*\.ipa$",
+        "includePrereleases": False,
+        "tintColor": "FF9500",
+    },
 ]
 
 USER_AGENT = "my-ipa-repo-generator"
