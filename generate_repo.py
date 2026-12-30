@@ -112,6 +112,15 @@ APPS = [
         "iconURL": "https://raw.githubusercontent.com/Aidoku/Aidoku/main/Aidoku/App/Resources/Assets.xcassets/AppIcon.appiconset/Icon.png",
         "tintColor": "3478F6",
     },
+    {
+        "repo": "Sxuan-Coder/open-apex-drama",
+        "name": "ApexDrama",
+        "bundleIdentifier": "com.apex.apexduanju",
+        "assetRegex": r"^ApexDrama-.*_ios_unsigned\.ipa$",
+        "includePrereleases": False,
+        "iconURL": "https://raw.githubusercontent.com/Sxuan-Coder/open-apex-drama/master/assets/images/logo.png",
+        "tintColor": "FF6B6B",
+    },
 ]
 
 USER_AGENT = "my-ipa-repo-generator"
