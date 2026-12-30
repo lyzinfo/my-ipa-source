@@ -121,6 +121,14 @@ APPS = [
         "iconURL": "https://raw.githubusercontent.com/Sxuan-Coder/open-apex-drama/master/assets/images/logo.png",
         "tintColor": "FF6B6B",
     },
+    {
+        "repo": "whykang/ssts--Android",
+        "name": "随身听书",
+        "bundleIdentifier": "com.wang.ssts",
+        "assetRegex": r"^ssts-ios-.*-unsigned\.ipa$",
+        "includePrereleases": False,
+        "tintColor": "FF9500",
+    },
 ]
 
 USER_AGENT = "my-ipa-repo-generator"
