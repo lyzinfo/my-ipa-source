@@ -112,12 +112,6 @@ APPS = [
         "iconURL": "https://raw.githubusercontent.com/Aidoku/Aidoku/main/Aidoku/App/Resources/Assets.xcassets/AppIcon.appiconset/Icon.png",
         "tintColor": "3478F6",
     },
-    {
-        "repo": "CyrilPeng/Venera-Next",
-        "name": "Venera-Next",
-        "assetRegex": r"^Aidoku\.ipa$",
-        "includePrereleases": False,
-    },
 ]
 
 USER_AGENT = "my-ipa-repo-generator"
